@@ -1,0 +1,12 @@
+{
+  "reference_commit": "083e278249e3c03f10bc4d51b2a85f3f4a09982d",
+  "sha256": {
+    "alarm_policy.py": "2464d1096c4e52b197aeb302e2d12f657dcfd591b28cef5f1f351a54193d04bb",
+    "calibration.py": "bd15c06b67dbd2a50cae4e6fef8e51637aecb55eb2aeecc70f5fd6fcb98727c7",
+    "error_analysis.py": "a0610a5476d390b318cfd801656dcd0db118f28bc3a27eadf4c7fad21b1a332f",
+    "feature_engineering.py": "f04d77cd9ef9de85cf70698a59a3ce89637ffb2f1d42e322797c1e16805dd446",
+    "model_comparison.py": "49e36c996593113755ae046e6e5fc74d341a305d50d6bc608387c6eeb062bd88",
+    "paths.py": "0e2202f1ef5d3f3ede79af664e393cd16ff45e2750730e39bea1bf2bd230b126",
+    "preprocessing.py": "8ddf2c4cb325b02b0cdda6a1792e0a521af15e75b60936e6dcccf29aadc332bc"
+  }
+}
